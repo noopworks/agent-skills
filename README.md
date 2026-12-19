@@ -6,4 +6,4 @@ của tổ chức nào.
 Shared agent skills from Noopworks in the open `SKILL.md` format: reusable processes and judgment, no organization-specific
 facts. Docs are in Vietnamese.
 
-License: [Apache-2.0](LICENSE).
+Đóng góp: [CONTRIBUTING.md](CONTRIBUTING.md). License: [Apache-2.0](LICENSE).
