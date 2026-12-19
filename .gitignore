@@ -1,0 +1,4 @@
+# Denylist quét rò (tên tổ chức, hệ thống, người): chỉ nằm ở máy, không bao giờ commit
+*.local
+*.local.*
+!*.local.example
